@@ -6,10 +6,10 @@ Auto-synced from [jianjiale](http://192.168.10.174:9181/jianjiale) on weekdays a
 
 | | |
 |---|---|
-| Synced at | `2026-11-26T18:00:07+08:00` |
-| Range | `2025-11-27` → `2026-11-26` |
-| Contributions | **1124** |
-| Active days | **111** |
+| Synced at | `2026-11-27T18:00:08+08:00` |
+| Range | `2025-11-28` → `2026-11-27` |
+| Contributions | **1151** |
+| Active days | **112** |
 | Peak day | `2026-11-10` (**47**) |
 
 Source: GitLab Events API → daily aggregation (same idea as profile `calendar.json`).
